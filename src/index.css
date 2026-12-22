@@ -1,0 +1,32 @@
+:root {
+  font-family: Inter, "Segoe UI", Arial, sans-serif;
+  color: #13233f;
+  background: #f7f9fc;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #f7f9fc;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(29, 87, 197, 0.06), transparent 24rem),
+    #f7f9fc;
+}
+
+button,
+a,
+iframe {
+  -webkit-tap-highlight-color: transparent;
+}
